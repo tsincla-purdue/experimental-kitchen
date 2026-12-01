@@ -8,6 +8,7 @@ Recipes as engineering specifications: explicit material inputs, operating param
 |---|---|---|---|
 | [AP-001](recipes/AP-001.md) | Olive oil and almond apple pudding cake | 1.1 | Successful kitchen trial |
 | [PU-001](recipes/PU-001.md) | Pineapple upside-down cake | 1.0 | Successful kitchen trial |
+| [EP-001](recipes/EP-001.md) | Eggnog pie | 1.0 | Developer-supplied formulation |
 
 ## Methodology
 
