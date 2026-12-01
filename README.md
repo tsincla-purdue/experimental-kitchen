@@ -1,0 +1,13 @@
+# Experimental Kitchen
+
+Recipes as engineering specifications: explicit material inputs, operating parameters, reproducible procedures, and empirical observations. The objective is good food, not paperwork.
+
+## Specifications
+
+| ID | Product | Revision | Status |
+|---|---|---|---|
+| [AP-001](recipes/AP-001.md) | Olive oil and almond apple pudding cake | 1.1 | Successful kitchen trial |
+
+## Methodology
+
+Distinguish observed outcomes from proposed modifications. Record deviations from the initial protocol and retain revision histories. Successful trials establish feasibility, not optimality.
