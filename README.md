@@ -8,6 +8,8 @@ Recipes as engineering specifications: explicit material inputs, operating param
 |---|---|---|---|
 | [AP-001](recipes/AP-001.md) | Olive oil and almond apple pudding cake | 1.1 | Successful kitchen trial |
 
+| [PU-001](recipes/PU-001.md) | Pineapple upside-down cake | 1.0 | Successful kitchen trial |
+
 ## Methodology
 
 Distinguish observed outcomes from proposed modifications. Record deviations from the initial protocol and retain revision histories. Successful trials establish feasibility, not optimality.
